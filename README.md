@@ -1,56 +1,72 @@
 # Python Automation
 
-A practical Python automation portfolio focused on solving real problems with Python.
+A practical Python automation portfolio built around solving real, specific problems for businesses — not just showing off code.
 
-This repository contains three projects that demonstrate different areas of Python automation, from collecting web data to repairing existing code and connecting systems through APIs and webhooks.
+This repository is the hub for three focused projects, each representing a real service: collecting hard-to-reach web data, fixing broken Python code, and connecting business systems through APIs and webhooks.
+
+---
+
+## Why This Portfolio Exists
+
+Most businesses don't need a "Python expert." They need one of three things fixed:
+
+1. **They can't get the data they need** from a website.
+2. **Their Python code is broken** and they don't know why.
+3. **Their tools don't talk to each other**, so someone is doing it by hand.
+
+Each project below is built to prove I can solve exactly one of those problems — cleanly, reliably, and with real engineering practice (testing, error handling, documentation) behind it.
+
+---
 
 ## Projects
 
-### 1. Python Dynamic Data Extraction
+### 🔵 1. Python Dynamic Data Extraction
+**[→ View Repository](https://github.com/CharlesKariuki-001/python-data-extraction)**
 
-A tool for collecting information from modern websites, including websites where content is loaded using JavaScript.
+A tool for collecting data from modern websites — including sites where content only appears after JavaScript loads.
 
-The project focuses on:
+**Focus areas:**
+- Dynamic web data extraction (Playwright)
+- Handling pagination and lazy-loaded content
+- Data validation before output
+- Clean CSV / JSON output
+- Reliable, repeatable automation — not a one-off script
 
-- Dynamic web data extraction
-- Playwright
-- Data validation
-- Structured data
-- CSV and JSON output
-- Reliable automation
+**Goal:** turn messy, hard-to-reach web data into structured, trustworthy output a business can actually use.
 
-The goal is to turn difficult-to-collect web information into clean and useful data.
+---
 
-### 2. Python Code Rescue
+### 🟠 2. Python Code Rescue
+**[→ View Repository](https://github.com/CharlesKariuki-001/python-code-rescue)**
 
-A practical project focused on understanding, repairing, testing, and improving existing Python code.
+A project focused on diagnosing, repairing, and improving existing Python code — including code that was AI-generated and almost works.
 
-The project focuses on:
+**Focus areas:**
+- Finding and reproducing bugs
+- Understanding someone else's code, not just writing your own
+- Fixing dependency, import, and runtime errors
+- Writing tests to prove the fix actually works
+- Improving reliability, not just patching symptoms
 
-- Finding bugs
-- Understanding existing code
-- Fixing broken functionality
-- Improving code quality
-- Writing tests
-- Making existing projects more reliable
+**Goal:** prove I can walk into an existing, broken codebase and make it work — a very different (and very in-demand) skill from writing new code from scratch.
 
-The goal is to demonstrate that I can work with existing Python systems, not only create new ones.
+---
 
-### 3. FastAPI Webhook Automation
+### 🟢 3. FastAPI Webhook Automation
+**[→ View Repository](https://github.com/CharlesKariuki-001/fastapi-webhook-automation)**
 
-A backend automation project that uses FastAPI and webhooks to connect different systems and automate tasks.
+A backend automation project using FastAPI to receive, validate, and forward data between systems — the kind of small integration that replaces manual copy-paste work or an expensive subscription tool.
 
-The project focuses on:
+**Focus areas:**
+- FastAPI and REST APIs
+- Webhook handling
+- Request/response validation
+- Structured automation workflows
+- Clean, maintainable backend code
 
-- FastAPI
-- REST APIs
-- Webhooks
-- HTTP requests
-- Automation workflows
-- API validation
-- Backend development
+**Goal:** show how a lightweight Python service can connect two systems that don't currently talk to each other.
 
-The goal is to demonstrate how Python can be used to connect systems and automate repetitive processes.
+---
 
 ## Repository Structure
 
@@ -75,3 +91,25 @@ Python-Automation/
 │
 ├── .gitignore
 └── README.md
+```
+
+---
+
+## How These Fit Together
+
+Each project stands alone, but together they cover the three most common technical bottlenecks a small business runs into:
+
+| Problem | Project |
+|---|---|
+| "We can't get the data we need." | Python Dynamic Data Extraction |
+| "Our script doesn't work." | Python Code Rescue |
+| "Our tools don't talk to each other." | FastAPI Webhook Automation |
+
+---
+
+## About
+
+Built by **Charles Kariuki** — Python automation and data engineering, focused on practical, reliable solutions for real business problems.
+
+📍 Nairobi, Kenya
+🔗 [LinkedIn](https://ke.linkedin.com/in/charles-mburu-838965382) · [X / Twitter](https://x.com/KariukiBuilds__)
