@@ -39,7 +39,7 @@ A tool for collecting data from modern websites including sites where content on
 ### 🟠 2. Python Code Rescue
 **[→ View Repository](https://github.com/CharlesKariuki-001/python-code-rescue)**
 
-A project focused on diagnosing, repairing, and improving existing Python code — including code that was AI-generated and almost works.
+A project focused on diagnosing, repairing, and improving existing Python code including code that was AI-generated and almost works.
 
 **Focus areas:**
 - Finding and reproducing bugs
