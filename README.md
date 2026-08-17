@@ -1,116 +1,61 @@
 # Python Automation
 
-A practical Python automation portfolio built around solving real, specific problems for businesses not just showing off code.
+Freelance work built around three specific problems businesses actually pay to have fixed, not a general "I know Python" pitch.
 
-This repository is the hub for three focused projects, each representing a real service: collecting hard-to-reach web data, fixing broken Python code, and connecting business systems through APIs and webhooks.
+## The problem
 
----
+Most small businesses do not need a Python expert. They need one of three things fixed. They cannot get data they need out of a website. Their Python code is broken and nobody on the team knows why. Or two of their tools should talk to each other automatically and currently do not, so someone is doing that work by hand, every day, forever.
 
-## Why This Portfolio Exists
+This repository is the proof that I can solve each of those three problems specifically, with real engineering behind it: tests, error handling, and documentation that explains what was actually done, not just a script that happened to work once.
 
-Most businesses don't need a "Python expert." They need one of three things fixed:
+## Why this exists alongside the security work
 
-1. **They can't get the data they need** from a website.
-2. **Their Python code is broken** and they don't know why.
-3. **Their tools don't talk to each other**, so someone is doing it by hand.
+Vigilant AI, AfricaNDR, and AI Security Engineering are where the depth is. This is where the income is, and it keeps my general engineering ability sharp at the same time: working with real APIs, real broken code, real production style backend work. The two feed each other. Better Python engineering here makes the security work better too.
 
-Each project below is built to prove I can solve exactly one of those problems  cleanly, reliably, and with real engineering practice (testing, error handling, documentation) behind it.
+## The three projects
 
----
+**Python Dynamic Data Extraction**
+Pulls structured data out of modern websites, including ones where the content only loads after JavaScript runs.
+[Repository](https://github.com/CharlesKariuki-001/python-data-extraction)
 
-## Projects
+**Python Code Rescue**
+Diagnoses and repairs broken Python code, including code that was AI generated and almost worked. Real before and after cases, each one documented: what was broken, why, and how it was fixed.
+[Repository](https://github.com/CharlesKariuki-001/python-code-rescue)
 
-### 🔵 1. Python Dynamic Data Extraction
-**[→ View Repository](https://github.com/CharlesKariuki-001/python-data-extraction)**
+**FastAPI Webhook Automation**
+A backend service that receives, validates, and forwards data between two systems, the kind of small integration that replaces manual copy paste work or an expensive subscription tool.
+[Repository](https://github.com/CharlesKariuki-001/fastapi-webhook-automation)
 
-A tool for collecting data from modern websites including sites where content only appears after JavaScript loads.
+## How these fit together
 
-**Focus areas:**
-- Dynamic web data extraction (Playwright)
-- Handling pagination and lazy-loaded content
-- Data validation before output
-- Clean CSV / JSON output
-- Reliable, repeatable automation not a one-off script
-
-**Goal:** turn messy, hard-to-reach web data into structured, trustworthy output a business can actually use.
-
----
-
-### 🟠 2. Python Code Rescue
-**[→ View Repository](https://github.com/CharlesKariuki-001/python-code-rescue)**
-
-A project focused on diagnosing, repairing, and improving existing Python code including code that was AI-generated and almost works.
-
-**Focus areas:**
-- Finding and reproducing bugs
-- Understanding someone else's code, not just writing your own
-- Fixing dependency, import, and runtime errors
-- Writing tests to prove the fix actually works
-- Improving reliability, not just patching symptoms
-
-**Goal:** prove I can walk into an existing, broken codebase and make it work a very different (and very in-demand) skill from writing new code from scratch.
-
----
-
-### 🟢 3. FastAPI Webhook Automation
-**[→ View Repository](https://github.com/CharlesKariuki-001/fastapi-webhook-automation)**
-
-A backend automation project using FastAPI to receive, validate, and forward data between systems — the kind of small integration that replaces manual copy-paste work or an expensive subscription tool.
-
-**Focus areas:**
-- FastAPI and REST APIs
-- Webhook handling
-- Request/response validation
-- Structured automation workflows
-- Clean, maintainable backend code
-
-**Goal:** show how a lightweight Python service can connect two systems that don't currently talk to each other.
-
----
-
-## Repository Structure
-
-```text
-Python-Automation/
-│
-├── python-data-extraction/
-│   ├── src/
-│   ├── tests/
-│   ├── data/
-│   └── docs/
-│
-├── python-code-rescue/
-│   ├── src/
-│   ├── tests/
-│   └── docs/
-│
-├── fastapi-webhook-automation/
-│   ├── src/
-│   ├── tests/
-│   └── docs/
-│
-├── .gitignore
-└── README.md
-```
-
----
-
-## How These Fit Together
-
-Each project stands alone, but together they cover the three most common technical bottlenecks a small business runs into:
-
-| Problem | Project |
+| The problem a client has | The project that solves it |
 |---|---|
-| "We can't get the data we need." | Python Dynamic Data Extraction |
-| "Our script doesn't work." | Python Code Rescue |
-| "Our tools don't talk to each other." | FastAPI Webhook Automation |
+| We cannot get the data we need | Python Dynamic Data Extraction |
+| Our script does not work | Python Code Rescue |
+| Our tools do not talk to each other | FastAPI Webhook Automation |
 
----
+## Layout
+
+```
+python-data-extraction/
+    src/
+    tests/
+    data/
+    docs/
+python-code-rescue/
+    src/
+    tests/
+    docs/
+fastapi-webhook-automation/
+    src/
+    tests/
+    docs/
+```
 
 ## About
 
-Built by **Charles Kariuki** 
-Python automation and data engineering, focused on practical, reliable solutions for real business problems.
+Charles Kariuki. Python automation and data engineering, focused on practical, reliable fixes for real business problems.
 
-📍 Nairobi, Kenya
-🔗 [LinkedIn](https://ke.linkedin.com/in/charles-mburu-838965382) · [X / Twitter](https://x.com/KariukiBuilds__)
+Nairobi, Kenya.
+LinkedIn: [Charles Mburu](https://ke.linkedin.com/in/charles-mburu-838965382)
+X: [@KariukiBuilds__](https://x.com/KariukiBuilds__)
