@@ -1,6 +1,6 @@
 # Python Automation
 
-A practical Python automation portfolio built around solving real, specific problems for businesses — not just showing off code.
+A practical Python automation portfolio built around solving real, specific problems for businesses not just showing off code.
 
 This repository is the hub for three focused projects, each representing a real service: collecting hard-to-reach web data, fixing broken Python code, and connecting business systems through APIs and webhooks.
 
@@ -14,7 +14,7 @@ Most businesses don't need a "Python expert." They need one of three things fixe
 2. **Their Python code is broken** and they don't know why.
 3. **Their tools don't talk to each other**, so someone is doing it by hand.
 
-Each project below is built to prove I can solve exactly one of those problems — cleanly, reliably, and with real engineering practice (testing, error handling, documentation) behind it.
+Each project below is built to prove I can solve exactly one of those problems  cleanly, reliably, and with real engineering practice (testing, error handling, documentation) behind it.
 
 ---
 
@@ -23,14 +23,14 @@ Each project below is built to prove I can solve exactly one of those problems �
 ### 🔵 1. Python Dynamic Data Extraction
 **[→ View Repository](https://github.com/CharlesKariuki-001/python-data-extraction)**
 
-A tool for collecting data from modern websites — including sites where content only appears after JavaScript loads.
+A tool for collecting data from modern websites including sites where content only appears after JavaScript loads.
 
 **Focus areas:**
 - Dynamic web data extraction (Playwright)
 - Handling pagination and lazy-loaded content
 - Data validation before output
 - Clean CSV / JSON output
-- Reliable, repeatable automation — not a one-off script
+- Reliable, repeatable automation not a one-off script
 
 **Goal:** turn messy, hard-to-reach web data into structured, trustworthy output a business can actually use.
 
@@ -48,7 +48,7 @@ A project focused on diagnosing, repairing, and improving existing Python code �
 - Writing tests to prove the fix actually works
 - Improving reliability, not just patching symptoms
 
-**Goal:** prove I can walk into an existing, broken codebase and make it work — a very different (and very in-demand) skill from writing new code from scratch.
+**Goal:** prove I can walk into an existing, broken codebase and make it work a very different (and very in-demand) skill from writing new code from scratch.
 
 ---
 
