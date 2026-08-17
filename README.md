@@ -109,7 +109,8 @@ Each project stands alone, but together they cover the three most common technic
 
 ## About
 
-Built by **Charles Kariuki** — Python automation and data engineering, focused on practical, reliable solutions for real business problems.
+Built by **Charles Kariuki** 
+Python automation and data engineering, focused on practical, reliable solutions for real business problems.
 
 📍 Nairobi, Kenya
 🔗 [LinkedIn](https://ke.linkedin.com/in/charles-mburu-838965382) · [X / Twitter](https://x.com/KariukiBuilds__)
