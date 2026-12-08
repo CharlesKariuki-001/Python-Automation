@@ -1,6 +1,5 @@
 # Python Automation
 
-Freelance work built around three specific problems businesses actually pay to have fixed, not a general "I know Python" pitch.
 
 ## The problem
 
